@@ -1,0 +1,68 @@
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;
+  background: #ffccd9; /* jasnoróżowe tło */
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  position: relative;
+  z-index: 10;
+  background: white;
+  padding: 30px 40px;
+  border-radius: 20px;
+  text-align: center;
+  width: 340px;
+  margin: auto;
+  top: 30%;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+h1 {
+  transition: font-size 0.2s ease;
+}
+
+.buttons {
+  margin-top: 25px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: font-size 0.2s ease;
+}
+
+#yes {
+  background: #ff5c8a;
+  color: white;
+}
+
+#no {
+  background: #ccc;
+  margin-left: 15px;
+}
+
+/* LATAJĄCE SERDUSZKA */
+#hearts {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* EKSPLOZJA SERDUSZEK */
+.boom {
+  position: fixed;
+  font-size: 24px;
+  animation: explode 1.2s ease-out forwards;
+  pointer-events: none;
+}
+
+@keyframes explode {
+  from {transform: translate(0,0) scale(1); opacity:1;}
+  to {transform: translate(var(--x), var(--y)) scale(1.5); opacity:0;}
+}
